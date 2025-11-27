@@ -1,0 +1,21 @@
+### 获取所有待办事项
+GET http://localhost:8080/api/todos
+
+###
+
+### 添加一个待办事项
+POST http://localhost:8080/api/todos
+Content-Type: application/json
+
+{
+  "title": "学习Spring Boot",
+  "description": "完成AI工程简历项目",
+  "priority": "HIGH"
+}
+
+###
+
+### 获取ID为1的任务的AI建议
+GET http://localhost:8080/api/todos/1/suggest
+
+###
